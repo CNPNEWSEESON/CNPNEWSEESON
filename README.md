@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm CNPNEWSEESON 👋</h1>
+<h1 align="center">Hi, I'm Chanaphon 👋</h1>
 
 <p align="center">
-  Student developer learning microservices and web development<br/>
+  Student at <b>Rajamangala University of Technology Isan (RMUTI)</b><br/>
   Building things, breaking things, and learning from both.
 </p>
 
@@ -14,21 +14,45 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Studying microservice architecture and web development
-- 🔭 Currently working on: **Scaffold Microservice and Web Development** (course project)
-- 🌱 Learning: API contracts, service design, TypeScript, Bun
-- 🐧 Daily setup: Windows + WSL (Ubuntu), VS Code
+- 🎓 Studying at Rajamangala University of Technology Isan (RMUTI)
+- 🌱 Learning web development, backend APIs and desktop apps
+- 🤖 Coding with AI-assisted tools every day
 - 📫 Reach me: <!-- add your email or social link -->
 
 ## 🛠️ Tech Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+
+### Frameworks & Libraries
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PyQt](https://img.shields.io/badge/PyQt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CustomTkinter](https://img.shields.io/badge/CustomTkinter-1F6AA5?style=for-the-badge&logo=python&logoColor=white)
+
+### Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### IDE & Tools
+
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 ## 📊 GitHub Stats
 
@@ -36,13 +60,6 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=CNPNEWSEESON&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CNPNEWSEESON&layout=compact&hide_border=true" alt="Top languages" />
 </p>
-
-## 📌 Featured Projects
-
-| Project | Description |
-| ------- | ----------- |
-| [Scaffold-Microservice-and-Web-Development](https://github.com/CNPNEWSEESON/Scaffold-Microservice-and-Web-Development) | Course project on scaffolding microservices and a web front end |
-| <!-- your project --> | <!-- short description --> |
 
 ## 🤝 Let's Connect
 
